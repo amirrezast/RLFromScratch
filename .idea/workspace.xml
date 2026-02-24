@@ -5,8 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6f86ad46-40c0-45d3-876b-8526f73af5b6" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/02.0_ModelFree_MonteCarlo_PolicyEvaluation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/02.1_ModelFree_MonteCarlo_GreedyPolicy.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/02.2_ModelFree_MonteCarlo_PolicyControl.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/01.2_ModelBased_DP_PolicyImprovment_Human.py" beforeDir="false" afterPath="$PROJECT_DIR$/01.2_ModelBased_DP_PolicyImprovment_Human.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,41 +34,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Python.01.1_ModelBased_DP_Value Iteration.executor&quot;: &quot;Run&quot;,
-    &quot;Python.01.2_ModelBased_DP_PolicyImprovment_Human.executor&quot;: &quot;Run&quot;,
-    &quot;Python.01_ModelBased_DP_PolicyEvaluation.executor&quot;: &quot;Run&quot;,
-    &quot;Python.01_ModelBased_DP_PolicyEvaluation_Human.executor&quot;: &quot;Run&quot;,
-    &quot;Python.z_else.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.01.1_ModelBased_DP_Value Iteration.executor": "Run",
+    "Python.01.2_ModelBased_DP_PolicyImprovment_Human.executor": "Run",
+    "Python.01_ModelBased_DP_PolicyEvaluation.executor": "Run",
+    "Python.01_ModelBased_DP_PolicyEvaluation_Human.executor": "Run",
+    "Python.02.0_ModelFree_MonteCarlo.executor": "Run",
+    "Python.02.1_ModelFree_MonteCarlo_GreedyPolicy (1).executor": "Run",
+    "Python.02.1_ModelFree_MonteCarlo_PolicyControl.executor": "Run",
+    "Python.z_else.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main"
   }
-}</component>
-  <component name="RunManager" selected="Python.01.2_ModelBased_DP_PolicyImprovment_Human">
-    <configuration name="01.1_ModelBased_DP_Value Iteration" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="RLFromScratch" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/01.1_ModelBased_DP_Value Iteration.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
+}]]></component>
+  <component name="RunManager" selected="Python.02.1_ModelFree_MonteCarlo_GreedyPolicy (1)">
     <configuration name="01.2_ModelBased_DP_PolicyImprovment_Human" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="RLFromScratch" />
       <option name="ENV_FILES" value="" />
@@ -81,28 +64,6 @@
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/01.2_ModelBased_DP_PolicyImprovment_Human.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration name="01_ModelBased_DP_PolicyEvaluation" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="RLFromScratch" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/01_ModelBased_DP_PolicyEvaluation.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -133,7 +94,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="z_else" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="02.0_ModelFree_MonteCarlo_PolicyEvaluation" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="RLFromScratch" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -146,7 +107,51 @@
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/z_else.py" />
+      <option name="SCRIPT_NAME" value="E:\PycharmProjects\RLFromScratch\02.0_ModelFree_MonteCarlo_PolicyEvaluation.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="02.1_ModelFree_MonteCarlo_GreedyPolicy (1)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="RLFromScratch" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/02.1_ModelFree_MonteCarlo_GreedyPolicy.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="02.1_ModelFree_MonteCarlo_GreedyPolicy" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="RLFromScratch" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="E:\PycharmProjects\RLFromScratch\02.1_ModelFree_MonteCarlo_GreedyPolicy.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -157,11 +162,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.01.2_ModelBased_DP_PolicyImprovment_Human" />
-        <item itemvalue="Python.01.1_ModelBased_DP_Value Iteration" />
-        <item itemvalue="Python.z_else" />
+        <item itemvalue="Python.02.1_ModelFree_MonteCarlo_GreedyPolicy (1)" />
+        <item itemvalue="Python.02.1_ModelFree_MonteCarlo_GreedyPolicy" />
+        <item itemvalue="Python.02.0_ModelFree_MonteCarlo_PolicyEvaluation" />
         <item itemvalue="Python.01_ModelBased_DP_PolicyEvaluation_Human" />
-        <item itemvalue="Python.01_ModelBased_DP_PolicyEvaluation" />
+        <item itemvalue="Python.01.2_ModelBased_DP_PolicyImprovment_Human" />
       </list>
     </recent_temporary>
   </component>
